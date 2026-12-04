@@ -103,6 +103,12 @@ The database uses primary keys and foreign keys to establish relationships betwe
 
 ---
 
+## ER Diagram
+
+![Uploading image.png…](Detailed_Class_Diagram.png)
+
+---
+
 ## Database & SQL Implementation
 
 SQL was used to create and manage the database structure and its relationships.
@@ -150,11 +156,11 @@ The following screenshots demonstrate the website interface and selected system 
 
 ![Customer Homepage](customer_interface.jpg)
 
-### Movie Details and Showtimes
+### Movies Page
 
 ![Movie Details](movies.png)
 
-### Seat Selection
+### Showtimes
 
 ![Seat Selection](seat_and_showtime.png)
 

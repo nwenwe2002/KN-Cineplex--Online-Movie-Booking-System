@@ -103,7 +103,7 @@ The database uses primary keys and foreign keys to establish relationships betwe
 
 ---
 
-## ER Diagram
+## Detailed Class Diagram
 
 ![Uploading image.png…](Detailed_Class_Diagram.png)
 

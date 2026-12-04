@@ -97,6 +97,12 @@ The database uses primary keys and foreign keys to establish relationships betwe
 
 ---
 
+## ER Diagram
+
+![Uploading image.png…](ER_Diagram.png)
+
+---
+
 ## Database & SQL Implementation
 
 SQL was used to create and manage the database structure and its relationships.

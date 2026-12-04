@@ -142,7 +142,7 @@ The following screenshots demonstrate the website interface and selected system 
 
 ### Customer Homepage
 
-![Customer Homepage](Screenshots/Homepage.png)
+![Customer Homepage](customer_interface.jpg)
 
 ### Movie Details and Showtimes
 

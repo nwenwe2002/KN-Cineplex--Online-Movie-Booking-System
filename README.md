@@ -146,19 +146,23 @@ The following screenshots demonstrate the website interface and selected system 
 
 ### Movie Details and Showtimes
 
-![Movie Details](Screenshots/Movie-Details.png)
+![Movie Details](movies.png)
 
 ### Seat Selection
 
-![Seat Selection](Screenshots/Seat-Selection.png)
+![Seat Selection](seat_and_showtime.png)
 
 ### Booking Process
 
-![Booking](Screenshots/Booking.png)
+![Booking](payment.png)
 
 ### Admin Dashboard
 
-![Admin Dashboard](Screenshots/Admin-Dashboard.png)
+![Admin Dashboard](admin_dashboard.png)
+
+### Staff Dashboard
+
+![Staff Dashboard](staff_dashboard.png)
 
 ---
 
